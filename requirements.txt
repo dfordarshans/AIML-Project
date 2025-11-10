@@ -1,0 +1,6 @@
+Flask==2.3.3
+requests==2.31.0
+
+# Optional: Voice Assistant
+pyttsx3==2.90
+SpeechRecognition==3.10.0

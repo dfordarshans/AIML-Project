@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Cooking Assistant</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🍳 Smart Cooking Assistant</h1>
+            <p>Discover delicious recipes based on your available ingredients</p>
+        </header>
+
+        <main>
+            <section class="ingredient-input">
+                <h2>What ingredients do you have?</h2>
+                <div class="input-group">
+                    <input type="text" id="ingredientInput" placeholder="Enter an ingredient (e.g., chicken, tomatoes)">
+                    <button onclick="addIngredient()">Add</button>
+                </div>
+                <div class="ingredients-list" id="ingredientsList"></div>
+                <button class="search-btn" onclick="searchRecipes()" disabled id="searchBtn">
+                    🔍 Find Recipes
+                </button>
+            </section>
+
+            <section class="results" id="results" style="display: none;">
+                <h2>Recommended Recipes</h2>
+                <div class="recipes-grid" id="recipesGrid"></div>
+            </section>
+
+            <section class="recipe-detail" id="recipeDetail" style="display: none;">
+                <button class="back-btn" onclick="showResults()">← Back to Results</button>
+                <div class="recipe-content" id="recipeContent"></div>
+            </section>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

@@ -1,0 +1,104 @@
+[
+  {
+    "id": 1,
+    "name": "Spaghetti Carbonara",
+    "ingredients": ["spaghetti", "eggs", "bacon", "parmesan", "black pepper", "salt"],
+    "instructions": [
+      "Boil spaghetti in salted water until al dente",
+      "Cook bacon until crispy, reserve fat",
+      "Whisk eggs with parmesan and pepper",
+      "Toss hot pasta with bacon and egg mixture",
+      "Serve immediately with extra parmesan"
+    ],
+    "prep_time": 15,
+    "cook_time": 20,
+    "nutrition": {"calories": 520, "protein": 22, "carbs": 45, "fat": 28},
+    "cuisine": "Italian",
+    "difficulty": "Medium"
+  },
+  {
+    "id": 2,
+    "name": "Chicken Stir Fry",
+    "ingredients": ["chicken breast", "soy sauce", "garlic", "ginger", "vegetables", "oil", "rice"],
+    "instructions": [
+      "Cut chicken into strips",
+      "Heat oil in wok or large pan",
+      "Cook chicken until golden",
+      "Add garlic, ginger, and vegetables",
+      "Stir in soy sauce and serve over rice"
+    ],
+    "prep_time": 10,
+    "cook_time": 15,
+    "nutrition": {"calories": 380, "protein": 35, "carbs": 25, "fat": 15},
+    "cuisine": "Asian",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 3,
+    "name": "Vegetable Soup",
+    "ingredients": ["onion", "carrots", "celery", "tomatoes", "vegetable broth", "herbs", "salt"],
+    "instructions": [
+      "Chop all vegetables",
+      "Sauté onion, carrots, and celery",
+      "Add tomatoes and broth",
+      "Simmer for 20 minutes",
+      "Season with herbs and salt"
+    ],
+    "prep_time": 15,
+    "cook_time": 25,
+    "nutrition": {"calories": 120, "protein": 4, "carbs": 25, "fat": 2},
+    "cuisine": "International",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 4,
+    "name": "Pancakes",
+    "ingredients": ["flour", "eggs", "milk", "sugar", "baking powder", "butter", "salt"],
+    "instructions": [
+      "Mix dry ingredients in bowl",
+      "Whisk eggs, milk, and melted butter",
+      "Combine wet and dry ingredients",
+      "Cook on griddle until bubbles form",
+      "Flip and cook until golden"
+    ],
+    "prep_time": 10,
+    "cook_time": 15,
+    "nutrition": {"calories": 280, "protein": 8, "carbs": 35, "fat": 12},
+    "cuisine": "American",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 5,
+    "name": "Caesar Salad",
+    "ingredients": ["romaine lettuce", "parmesan", "croutons", "caesar dressing", "lemon", "garlic"],
+    "instructions": [
+      "Wash and chop romaine lettuce",
+      "Make dressing with garlic and lemon",
+      "Toss lettuce with dressing",
+      "Add parmesan and croutons",
+      "Serve immediately"
+    ],
+    "prep_time": 15,
+    "cook_time": 0,
+    "nutrition": {"calories": 220, "protein": 6, "carbs": 12, "fat": 18},
+    "cuisine": "Mediterranean",
+    "difficulty": "Easy"
+  },
+  {
+    "id": 6,
+    "name": "Beef Tacos",
+    "ingredients": ["ground beef", "taco shells", "lettuce", "tomatoes", "cheese", "onion", "spices"],
+    "instructions": [
+      "Brown ground beef with spices",
+      "Warm taco shells",
+      "Chop lettuce, tomatoes, and onion",
+      "Fill shells with beef and toppings",
+      "Serve with cheese"
+    ],
+    "prep_time": 10,
+    "cook_time": 15,
+    "nutrition": {"calories": 350, "protein": 20, "carbs": 25, "fat": 18},
+    "cuisine": "Mexican",
+    "difficulty": "Easy"
+  }
+]
